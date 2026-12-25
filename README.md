@@ -31,10 +31,11 @@
 | Product | Description | Platform | Links |
 | :--- | :--- | :--- | :--- |
 | **Stellar** | **Instant Log & Share** — Diary, Workout & Calorie Tracker (`Powered by Haistellar AI`) | iOS & Android | [Product Page](https://haistellar.com/products/stellar) · [App Store](https://apps.apple.com/us/app/stellar-ai-life-companions/id6768465620) · [Google Play](https://play.google.com/store/apps/details?id=com.haistellar.stellar) |
-| **Trady** | Stock market dip intelligence via **MacroCross Net** (`Powered by Haistellar AI`) | iOS & Android | *In Development* |
-| **Luminai** | Automated AI customer support & custom knowledge base (`Powered by Haistellar AI`) | Web & WordPress | [Product Page](https://haistellar.com/products/luminai) |
-| **Glidify** | Apple Magic Trackpad kinetic glide scrolling for Windows 11 | Windows 11 | [Product Page](https://haistellar.com/products/glidify) · [GitHub](https://github.com/hrak109/glidify) |
-| **Aura** | Low-latency WebRTC home security streaming matrix for Wyze cameras | Windows 11 | [Product Page](https://haistellar.com/products/aura) · [GitHub](https://github.com/hrak109/aura) |
+| **TradingCast** | Stock market weather forecast & macro regime radar (`Powered by Haistellar Quant`) | iOS & Android | [Product Page](https://haistellar.com/products/tradingcast) |
+| **Trady** | AI quantitative stock research & portfolio intelligence (`Powered by Haistellar AI`) | Web | [Product Page](https://haistellar.com/products/trady) · [Dev Preview](https://trady.haistellar.com) *(In Development)* |
+| **Luminai** | Automated AI customer support & custom knowledge base (`Powered by Haistellar AI`) | Web & WordPress | [Product Page](https://haistellar.com/products/luminai) · [WordPress.org](https://wordpress.org/plugins/luminai/) |
+| **Aura** | Low-latency WebRTC home security streaming matrix for Wyze cameras | Windows 11 | [Product Page](https://haistellar.com/products/aura) · [GitHub](https://github.com/hrak109/aura) · [Download](https://github.com/hrak109/aura/releases/latest) |
+| **Glidify** | Apple Magic Trackpad kinetic glide scrolling for Windows 11 | Windows 11 | [Product Page](https://haistellar.com/products/glidify) · [GitHub](https://github.com/hrak109/glidify) · [Download](https://github.com/hrak109/glidify/releases/latest) |
 
 <br>
 
@@ -49,55 +50,72 @@
 * **📅 Calendar & Task Manager:** Organize your schedule, events, and daily to-dos effortlessly.
 * **🗣️ Natural Language Practice:** Chat naturally in a new language with instant, friendly grammar corrections and context tips.
 * **🗺️ Travel Log:** Pin places you have visited and capture memories on the map.
-* **📔 Daily Diary & Quick Notes:** Reflect on your day and capture thoughts, checklists, and ideas before they slip away.
+* **📔 Daily Diary:** Reflect on your day and preserve personal moments effortlessly.
+* **📝 Quick Notes:** Jot down ideas, checklists, and thoughts before they slip away.
 * **🔐 Encrypted Password Vault:** Keep passwords locked on-device with zero-knowledge AES-256 encryption and Face ID / Touch ID.
 * **📖 Bible Study:** Explore scripture insights and grow your faith every day.
 
 ---
 
-### 2. 📈 Trady — *Confident Stock Market Dip Detection*
-`POWERED BY HAISTELLAR AI` · `iOS` · `Android` · `In Development`
+### 2. <img src="https://haistellar.com/assets/images/tradingcast_icon.png" alt="TradingCast Logo" width="28" height="28" align="absmiddle" style="border-radius: 6px;" /> [TradingCast](https://haistellar.com/products/tradingcast) — *Stock Market Weather Forecast*
+`POWERED BY HAISTELLAR QUANT` · `iOS` · `Android`
 
-**An upcoming mobile app for iOS and Android powered by Haistellar's proprietary `MacroCross Net` ML model to identify high-confidence dips in the stock market:**
+**Wall Street, translated into weather.** TradingCast turns macro regimes, causal 4-state HMM probabilities, 12-sector rotation, and your watchlist ("My Cities") into intuitive daily forecasts:
 
-* **🧠 Proprietary `MacroCross Net` ML Model:** Built on Haistellar's custom machine learning architecture that analyzes cross-market and macroeconomic signals to detect high-conviction stock market dips.
-* **🎯 Actionable Dip Signals:** Cuts through market noise and short-term volatility to highlight statistically confident dip opportunities.
-* **📱 Built for Mobile Investors:** Designed for iOS and Android to deliver clear market insights, confidence scores, and timely dip alerts on the go.
-
----
-
-### 3. 💬 [Luminai](https://haistellar.com/products/luminai) — *Automate Your Support with Luminai*
-`POWERED BY HAISTELLAR AI` · `Web` · `WordPress`
-
-**The first AI chatbot that actually understands your business.** Easily upload your business information, documents, and data, and watch as Luminai uses it to answer customer questions with pinpoint accuracy, 24/7:
-
-* **📚 Custom Knowledge Base:** Easily add your business information, PDFs, and documentation so Luminai can answer customer questions with human-like accuracy.
-* **⚡ 24/7 Customer Support:** Scale your support team effortlessly—Luminai handles simultaneous customer inquiries around the clock without losing context.
-* **🔌 WordPress Native:** Designed for the web with a dedicated WordPress plugin and Elementor widget for simple, one-click integration.
-* **🧠 Human-Like Accuracy:** Uses advanced language models and context retrieval to grasp nuance, intent, and complex follow-up questions.
+* **🌤️ Today's Market Sky & Macro HMM:** Synthesizes SPY, QQQ, VIX, 10Y–2Y yield curve, high-yield credit spreads, and causal 4-state HMM regime probabilities into a clear sky condition and storm score.
+* **⛈️ 5-Day Forecast & Macro Storm Calendar:** Tracks upcoming CPI, FOMC, and payroll catalysts with Storm Warning and Weather Watch severity tiers plus plain-English trader notes.
+* **🗺️ 12-Sector Regional Weather Map (RRG):** Maps 12 major US market sectors using Relative Rotation Graph (RS-Ratio & RS-Momentum)—from Sunny leaders to Rainy laggards.
+* **🏙️ My Cities — Ticker-Level Forecasts:** Pin favorite stocks like cities in a weather app to monitor 20D/50D moving-average posture, relative strength vs. SPY, ATR volatility, and earnings storm alerts.
+* **⚡ Quant Edge Pipeline:** Built with React Native & Expo backed by a FastAPI + Kafka GPU quant edge pipeline computing 15-minute market weather snapshots and on-demand ticker forecasts.
 
 ---
 
-### 4. 🖱️ [Glidify](https://haistellar.com/products/glidify) — *Apple Magic Trackpad Kinetic Glide for Windows 11*
-`Windows 11` · `Open Source` · [GitHub](https://github.com/hrak109/glidify)
+### 3. 📈 [Trady](https://haistellar.com/products/trady) — *AI Quantitative Stock Research & Portfolio Intelligence*
+`POWERED BY HAISTELLAR AI` · `Web` · `In Development` · [Dev Preview](https://trady.haistellar.com)
 
-**Brings authentic macOS / Apple Magic Trackpad inertial glide scrolling to Windows 11** for both standard mouse wheels and Windows Precision Touchpads:
+**AI-powered quantitative stock research & human-in-the-loop portfolio intelligence**, designed for both beginners and active investors:
 
-* **🌊 Smooth Kinetic Physics (`appleGlide`):** Transforms notched mouse wheels and standard Windows touchpads into fluid, multi-page kinetic glides with natural flick acceleration and smooth deceleration.
-* **⚡ Zero-Lag Native Engine:** Built on a lightweight 64-bit Win32 low-level input hook with high-frequency micro-step dispatch for responsive, stutter-free scrolling.
-* **🖥️ Fluent Dark UI:** Features a clean Windows 11 settings panel, live scroll playground, modifier passthrough (`Ctrl` zoom, `Alt` boost), and automatic game/CAD app bypass.
+* **🚦 Easy Mode & Pro Mode:** Switch seamlessly between jargon-free Easy Mode (traffic-light verdicts, 0–100 scores, plain Buy/Exit/Goal prices) and full Pro Mode with deep institutional metrics.
+* **🧠 Multi-Horizon ML Models:** Combines Day (Intraday), Swing, and Long-Term ML engines with FRED macro weather and institutional smart-money flow.
+* **🎯 Human-in-the-Loop Order Tickets:** Clear, actionable research and order tickets designed to keep investors in full control of every decision.
+
+---
+
+### 4. 💬 [Luminai](https://haistellar.com/products/luminai) — *Automate Your Support with Luminai*
+`POWERED BY HAISTELLAR AI` · `Web` · `WordPress` · [WordPress.org](https://wordpress.org/plugins/luminai/)
+
+**The AI support chatbot that actually understands your business.** Add your business details, policies, and FAQs in WordPress, and let Luminai answer customer questions with pinpoint accuracy, 24/7:
+
+* **📚 Custom Knowledge Base:** Easily add your business hours, pricing, services, and FAQs directly in WordPress. Luminai answers strictly from your business context.
+* **⚡ 24/7 Customer Support with Zero Hallucinations:** Delivers instant streaming responses around the clock—when a question falls outside your business info, Luminai gracefully directs visitors to contact your office instead of guessing.
+* **🔌 WordPress Native:** Integrate in one click via site-wide auto-injection, the `[luminai_chat]` shortcode, or the built-in Elementor widget.
+* **💳 Transparent Stripe Plans:** Start free right inside WordPress and upgrade anytime — **Free** (\$0/month), **Premium** (\$10/month), and **Enterprise** (\$39/month), with optional metered pay-as-you-go overages and spend caps.
 
 ---
 
 ### 5. 📹 [Aura](https://haistellar.com/products/aura) — *Live Security Streaming Matrix*
-`Windows` · `Open Source`
+`Windows 11` · `Open Source` · [GitHub](https://github.com/hrak109/aura) · [Download Latest Release](https://github.com/hrak109/aura/releases/latest)
 
 **A premium, glassmorphic, low-latency home security streaming matrix designed for Wyze cameras.** Aura bridges your cloud camera network with high-performance local WebRTC live feeds via an interactive web dashboard:
 
-* **⚡ Low-Latency Streaming:** Powered by the `go2rtc` streaming engine to deliver real-time WebRTC camera feeds directly to your browser or local devices.
+* **⚡ Low-Latency Streaming:** Powered by the `go2rtc` streaming engine to deliver real-time WebRTC camera feeds directly to your browser and local network devices.
 * **✨ Plug-and-Play Setup Wizard:** Interactive setup that securely handles credentials and initializes camera streams without manual configuration edits.
-* **🎨 Glassmorphic UI & Themes:** Sleek, responsive matrix interface supporting drag-and-drop grid layouts and dynamic themes (*Emerald*, *Cyan*, *Violet*, and *Amber*).
-* **🛡️ Standalone Windows App:** Packaged as a portable executable (`Aura.exe`) with hardened local loopback controls.
+* **🎨 Glassmorphic UI & Themes:** Sleek, responsive matrix interface supporting drag-and-drop grid layouts, column resizing, and dynamic themes (*Emerald*, *Cyan*, *Violet*, and *Amber*).
+* **🛡️ Hardened Local Controls:** Administrative operations protected by strict loopback origin checks (`127.0.0.1` / `::1`) and session authentication.
+* **🪟 Windows 11 Installer & Portable App:** Available as a one-click Windows 11 Setup Installer (auto-configuring LAN firewall rules) and a standalone portable executable (`Aura.exe`).
+
+---
+
+### 6. 🖱️ [Glidify](https://haistellar.com/products/glidify) — *Apple Magic Trackpad Kinetic Glide for Windows 11*
+`Windows 11` · `Open Source` · [GitHub](https://github.com/hrak109/glidify) · [Download Latest Release](https://github.com/hrak109/glidify/releases/latest)
+
+**Brings authentic macOS / Apple Magic Trackpad inertial glide scrolling to Windows 11** for both standard mouse wheels and Windows Precision Touchpads:
+
+* **🌊 Smooth Kinetic Physics (`appleGlide`):** Transforms notched mouse wheels and rigid Windows touchpads into fluid, multi-page kinetic glides with natural flick acceleration and viscous exponential decay.
+* **⚡ Zero-Lag Native Engine:** Built on a lightweight 64-bit Win32 `WH_MOUSE_LL` low-level input hook with zero-delay pointer/click bypass and 200Hz–250Hz sub-pixel dispatch.
+* **🎛️ Precision Touchpad & Mouse Tuning:** Includes a jitter deadzone filter, post-release coasting momentum, and independent natural scroll direction inversion.
+* **🖥️ Fluent Dark UI:** Features a clean Windows 11 settings panel, 1-click presets, live interactive scroll playground, modifier passthrough (`Ctrl` zoom, `Alt` double acceleration), and automatic game/CAD app bypass.
+* **🪟 Windows 11 Installer & Portable App:** Available as a lightweight per-user Windows 11 Setup Installer (no admin required) and a standalone portable executable (`Glidify.exe`).
 
 ---
 
@@ -106,16 +124,16 @@
 Behind our AI-powered products, the Haistellar platform is organized across three core infrastructure repositories:
 
 * **`haistellar-service`** — **Cloud Backend & API Services:** Hosts the core API servers, authentication, database management, and event-driven message brokers that connect our mobile and web applications.
-* **`haistellar-edge`** — **AI & Edge Inference Engine:** Runs Haistellar's distributed GPU compute workers, custom fine-tuned language models, RAG context pipelines, and proprietary ML models such as **MacroCross Net**.
+* **`haistellar-edge`** — **AI & Edge Inference Engine:** Runs Haistellar's distributed GPU compute workers, custom fine-tuned language models, RAG context pipelines, and proprietary ML & quant engines.
 * **`haistellar-web`** — **Web Portal & Control Console:** Powers the public [haistellar.com](https://haistellar.com) website, product pages, interactive developer portfolio, and live system management dashboard.
 
 ---
 
 ## 👨‍💻 About the Developer
 
-**Hee Bae** — *AI & Mobile Engineer | AI Researcher (Toronto, Canada)*
+**Hee Bae** — *ML & AI Engineer | AI Researcher (Toronto, Canada)*
 
-AI & Mobile Engineer and MSCS Candidate at **Georgia Tech** (*Master of Science in Computer Science — AI/ML*, Expected Dec 2027; *Bachelor of Science in Computer Science* from the **University of Waterloo**, June 2022) specializing in distributed multi-cloud & edge GPU LLM inference, custom deep learning (**PyTorch**, **CUDA**, **QLoRA**, **RAG**), high-throughput **FastAPI/Kafka** backends, and cross-platform **iOS/Android** mobile engineering—with proven production impact across **Haistellar**, **Oakhill Pines**, **IBM**, **Ecobee**, and **MindsLab**.
+ML & AI Engineer and MSCS Candidate at **Georgia Tech** (*Master of Science in Computer Science — AI/ML*, Expected Dec 2027) with a *Bachelor of Computer Science* from the **University of Waterloo** (June 2022). Specializes in open-source LLM downsizing (`rightsize-llm`), QLoRA SFT + DPO model distillation, hybrid cloud–edge ONNX routing, FastAPI/Kafka/Redis/AWS serving infrastructure, and cross-platform iOS/Android engineering—with proven production impact across **Haistellar**, **Oakhill Pines**, **IBM**, **Ecobee**, and **MindsLab**.
 
 * 📄 **Full Interactive Resume & Experience:** [haistellar.com/developer](https://haistellar.com/developer)
 * 🔗 **Links:** [LinkedIn (`linkedin.com/in/hbb109`)](https://www.linkedin.com/in/hbb109/) · [GitHub (`github.com/hrak109`)](https://github.com/hrak109)
