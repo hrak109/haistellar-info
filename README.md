@@ -24,6 +24,9 @@
 > ✨ **What does `POWERED BY HAISTELLAR AI` mean?**  
 > Products marked with **`POWERED BY HAISTELLAR AI`** are driven directly by proprietary AI infrastructure and custom-built machine learning and language models created by Haistellar.
 
+> 📊 **What does `POWERED BY HAISTELLAR QUANT` mean?**  
+> Products marked with **`POWERED BY HAISTELLAR QUANT`** are driven by Haistellar's proprietary quantitative finance and market-intelligence engine—combining macroeconomic regime models, statistical forecasting, and custom ML pipelines built in-house.
+
 ---
 
 ## 🚀 Products
@@ -33,7 +36,7 @@
 | <img src="https://haistellar.com/assets/images/logo_v2.png" alt="Stellar" width="20" height="20" align="absmiddle" /> **Stellar** | **Instant Log & Share** — Diary, Workout & Calorie Tracker (`Powered by Haistellar AI`) | iOS & Android | [Product Page](https://haistellar.com/products/stellar) · [App Store](https://apps.apple.com/us/app/stellar-ai-life-companions/id6768465620) · [Google Play](https://play.google.com/store/apps/details?id=com.haistellar.stellar) |
 | <img src="https://haistellar.com/assets/images/tradingcast_icon.png" alt="TradingCast" width="20" height="20" align="absmiddle" /> **TradingCast** | Stock market weather forecast & macro regime radar (`Powered by Haistellar Quant`) | iOS & Android | [Product Page](https://haistellar.com/products/tradingcast) *(In Development)* |
 | <img src="assets/icons/trady.svg" alt="Trady" width="20" height="20" align="absmiddle" /> **Trady** | Quantitative stock research & portfolio intelligence (`Powered by Haistellar Quant`) | Web | [Product Page](https://haistellar.com/products/trady) · [Internal Beta](https://trady.haistellar.com) *(In Testing)* |
-| <img src="assets/icons/luminai.png" alt="LuminAI" width="20" height="20" align="absmiddle" style="border-radius: 4px;" /> **LuminAI - AI Chatbot for Your Website** | Automated AI customer support & custom knowledge base (`Powered by Haistellar AI`) | Web & WordPress | [Product Page](https://haistellar.com/products/luminai) · [WordPress.org](https://wordpress.org/plugins/luminai/) |
+| <img src="assets/icons/luminai.png" alt="LuminAI" width="20" height="20" align="absmiddle" style="border-radius: 4px;" /> **LuminAI** | Automated AI customer support & custom knowledge base (`Powered by Haistellar AI`) | Web & WordPress | [Product Page](https://haistellar.com/products/luminai) · [WordPress.org](https://wordpress.org/plugins/luminai/) |
 | <img src="assets/icons/aura.png" alt="Aura" width="20" height="20" align="absmiddle" /> **Aura** | Low-latency WebRTC home security streaming matrix using the Wyze API *(Wyze cameras & products only for now)* | Windows 11 | [Product Page](https://haistellar.com/products/aura) · [GitHub](https://github.com/hrak109/aura) · [Download](https://github.com/hrak109/aura/releases/latest) |
 | <img src="assets/icons/glidify.png" alt="Glidify" width="20" height="20" align="absmiddle" /> **Glidify** | Apple Magic Trackpad kinetic glide scrolling for Windows 11 | Windows 11 | [Product Page](https://haistellar.com/products/glidify) · [GitHub](https://github.com/hrak109/glidify) · [Download](https://github.com/hrak109/glidify/releases/latest) |
 
@@ -81,7 +84,7 @@
 
 ---
 
-### 4. <img src="assets/icons/luminai.png" alt="LuminAI Logo" width="28" height="28" align="absmiddle" style="border-radius: 6px;" /> [LuminAI - AI Chatbot for Your Website](https://haistellar.com/products/luminai) — *Automate Your Support 24/7*
+### 4. <img src="assets/icons/luminai.png" alt="LuminAI Logo" width="28" height="28" align="absmiddle" style="border-radius: 6px;" /> [LuminAI](https://haistellar.com/products/luminai) — *Automate Your Support with LuminAI*
 `POWERED BY HAISTELLAR AI` · `Web` · `WordPress` · [WordPress.org](https://wordpress.org/plugins/luminai/)
 
 **The AI support chatbot that actually understands your business.** Add your business details, policies, and FAQs in WordPress, and let LuminAI answer customer questions with pinpoint accuracy, 24/7:
