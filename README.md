@@ -30,12 +30,12 @@
 
 | Product | Description | Platform | Links |
 | :--- | :--- | :--- | :--- |
-| **Stellar** | **Instant Log & Share** — Diary, Workout & Calorie Tracker (`Powered by Haistellar AI`) | iOS & Android | [Product Page](https://haistellar.com/products/stellar) · [App Store](https://apps.apple.com/us/app/stellar-ai-life-companions/id6768465620) · [Google Play](https://play.google.com/store/apps/details?id=com.haistellar.stellar) |
-| **TradingCast** | Stock market weather forecast & macro regime radar (`Powered by Haistellar Quant`) | iOS & Android | [Product Page](https://haistellar.com/products/tradingcast) |
-| **Trady** | AI quantitative stock research & portfolio intelligence (`Powered by Haistellar AI`) | Web | [Product Page](https://haistellar.com/products/trady) · [Dev Preview](https://trady.haistellar.com) *(In Development)* |
-| **Luminai** | Automated AI customer support & custom knowledge base (`Powered by Haistellar AI`) | Web & WordPress | [Product Page](https://haistellar.com/products/luminai) · [WordPress.org](https://wordpress.org/plugins/luminai/) |
-| **Aura** | Low-latency WebRTC home security streaming matrix for Wyze cameras | Windows 11 | [Product Page](https://haistellar.com/products/aura) · [GitHub](https://github.com/hrak109/aura) · [Download](https://github.com/hrak109/aura/releases/latest) |
-| **Glidify** | Apple Magic Trackpad kinetic glide scrolling for Windows 11 | Windows 11 | [Product Page](https://haistellar.com/products/glidify) · [GitHub](https://github.com/hrak109/glidify) · [Download](https://github.com/hrak109/glidify/releases/latest) |
+| <img src="https://haistellar.com/assets/images/logo_v2.png" alt="Stellar" width="20" height="20" align="absmiddle" /> **Stellar** | **Instant Log & Share** — Diary, Workout & Calorie Tracker (`Powered by Haistellar AI`) | iOS & Android | [Product Page](https://haistellar.com/products/stellar) · [App Store](https://apps.apple.com/us/app/stellar-ai-life-companions/id6768465620) · [Google Play](https://play.google.com/store/apps/details?id=com.haistellar.stellar) |
+| <img src="https://haistellar.com/assets/images/tradingcast_icon.png" alt="TradingCast" width="20" height="20" align="absmiddle" /> **TradingCast** | Stock market weather forecast & macro regime radar (`Powered by Haistellar Quant`) | iOS & Android | [Product Page](https://haistellar.com/products/tradingcast) *(In Development)* |
+| <img src="assets/icons/trady.svg" alt="Trady" width="20" height="20" align="absmiddle" /> **Trady** | Quantitative stock research & portfolio intelligence (`Powered by Haistellar Quant`) | Web | [Product Page](https://haistellar.com/products/trady) · [Internal Beta](https://trady.haistellar.com) *(In Testing)* |
+| <img src="assets/icons/luminai.svg" alt="Luminai" width="20" height="20" align="absmiddle" /> **Luminai** | Automated AI customer support & custom knowledge base (`Powered by Haistellar AI`) | Web & WordPress | [Product Page](https://haistellar.com/products/luminai) · [WordPress.org](https://wordpress.org/plugins/luminai/) |
+| <img src="assets/icons/aura.png" alt="Aura" width="20" height="20" align="absmiddle" /> **Aura** | Low-latency WebRTC home security streaming matrix using the Wyze API *(Wyze cameras & products only for now)* | Windows 11 | [Product Page](https://haistellar.com/products/aura) · [GitHub](https://github.com/hrak109/aura) · [Download](https://github.com/hrak109/aura/releases/latest) |
+| <img src="assets/icons/glidify.png" alt="Glidify" width="20" height="20" align="absmiddle" /> **Glidify** | Apple Magic Trackpad kinetic glide scrolling for Windows 11 | Windows 11 | [Product Page](https://haistellar.com/products/glidify) · [GitHub](https://github.com/hrak109/glidify) · [Download](https://github.com/hrak109/glidify/releases/latest) |
 
 <br>
 
@@ -58,7 +58,7 @@
 ---
 
 ### 2. <img src="https://haistellar.com/assets/images/tradingcast_icon.png" alt="TradingCast Logo" width="28" height="28" align="absmiddle" style="border-radius: 6px;" /> [TradingCast](https://haistellar.com/products/tradingcast) — *Stock Market Weather Forecast*
-`POWERED BY HAISTELLAR QUANT` · `iOS` · `Android`
+`POWERED BY HAISTELLAR QUANT` · `iOS` · `Android` · `In Development`
 
 **Wall Street, translated into weather.** TradingCast turns macro regimes, causal 4-state HMM probabilities, 12-sector rotation, and your watchlist ("My Cities") into intuitive daily forecasts:
 
@@ -70,10 +70,10 @@
 
 ---
 
-### 3. 📈 [Trady](https://haistellar.com/products/trady) — *AI Quantitative Stock Research & Portfolio Intelligence*
-`POWERED BY HAISTELLAR AI` · `Web` · `In Development` · [Dev Preview](https://trady.haistellar.com)
+### 3. <img src="assets/icons/trady.svg" alt="Trady Logo" width="28" height="28" align="absmiddle" /> [Trady](https://haistellar.com/products/trady) — *Quantitative Stock Research & Portfolio Intelligence*
+`POWERED BY HAISTELLAR QUANT` · `Web` · `In Testing` · [Internal Beta](https://trady.haistellar.com)
 
-**AI-powered quantitative stock research & human-in-the-loop portfolio intelligence**, designed for both beginners and active investors:
+**Quantitative stock research & human-in-the-loop portfolio intelligence**, powered by Haistellar Quant and designed for both beginners and active investors:
 
 * **🚦 Easy Mode & Pro Mode:** Switch seamlessly between jargon-free Easy Mode (traffic-light verdicts, 0–100 scores, plain Buy/Exit/Goal prices) and full Pro Mode with deep institutional metrics.
 * **🧠 Multi-Horizon ML Models:** Combines Day (Intraday), Swing, and Long-Term ML engines with FRED macro weather and institutional smart-money flow.
@@ -81,7 +81,7 @@
 
 ---
 
-### 4. 💬 [Luminai](https://haistellar.com/products/luminai) — *Automate Your Support with Luminai*
+### 4. <img src="assets/icons/luminai.svg" alt="Luminai Logo" width="28" height="28" align="absmiddle" /> [Luminai](https://haistellar.com/products/luminai) — *Automate Your Support with Luminai*
 `POWERED BY HAISTELLAR AI` · `Web` · `WordPress` · [WordPress.org](https://wordpress.org/plugins/luminai/)
 
 **The AI support chatbot that actually understands your business.** Add your business details, policies, and FAQs in WordPress, and let Luminai answer customer questions with pinpoint accuracy, 24/7:
@@ -93,11 +93,12 @@
 
 ---
 
-### 5. 📹 [Aura](https://haistellar.com/products/aura) — *Live Security Streaming Matrix*
+### 5. <img src="assets/icons/aura.png" alt="Aura Logo" width="28" height="28" align="absmiddle" /> [Aura](https://haistellar.com/products/aura) — *Live Security Streaming Matrix*
 `Windows 11` · `Open Source` · [GitHub](https://github.com/hrak109/aura) · [Download Latest Release](https://github.com/hrak109/aura/releases/latest)
 
-**A premium, glassmorphic, low-latency home security streaming matrix designed for Wyze cameras.** Aura bridges your cloud camera network with high-performance local WebRTC live feeds via an interactive web dashboard:
+**A premium, glassmorphic, low-latency home security streaming matrix built on the Wyze API.** Aura bridges your Wyze cloud camera network with high-performance local WebRTC live feeds via an interactive web dashboard *(currently supports Wyze cameras and products only)*:
 
+* **📡 Wyze API Integration:** Uses the official Wyze API for automatic camera discovery and P2P provisioning—**supports Wyze cameras and products only for now**.
 * **⚡ Low-Latency Streaming:** Powered by the `go2rtc` streaming engine to deliver real-time WebRTC camera feeds directly to your browser and local network devices.
 * **✨ Plug-and-Play Setup Wizard:** Interactive setup that securely handles credentials and initializes camera streams without manual configuration edits.
 * **🎨 Glassmorphic UI & Themes:** Sleek, responsive matrix interface supporting drag-and-drop grid layouts, column resizing, and dynamic themes (*Emerald*, *Cyan*, *Violet*, and *Amber*).
@@ -106,7 +107,7 @@
 
 ---
 
-### 6. 🖱️ [Glidify](https://haistellar.com/products/glidify) — *Apple Magic Trackpad Kinetic Glide for Windows 11*
+### 6. <img src="assets/icons/glidify.png" alt="Glidify Logo" width="28" height="28" align="absmiddle" /> [Glidify](https://haistellar.com/products/glidify) — *Apple Magic Trackpad Kinetic Glide for Windows 11*
 `Windows 11` · `Open Source` · [GitHub](https://github.com/hrak109/glidify) · [Download Latest Release](https://github.com/hrak109/glidify/releases/latest)
 
 **Brings authentic macOS / Apple Magic Trackpad inertial glide scrolling to Windows 11** for both standard mouse wheels and Windows Precision Touchpads:
@@ -133,7 +134,7 @@ Behind our AI-powered products, the Haistellar platform is organized across thre
 
 **Hee Bae** — *ML & AI Engineer | AI Researcher (Toronto, Canada)*
 
-ML & AI Engineer and MSCS Candidate at **Georgia Tech** (*Master of Science in Computer Science — AI/ML*, Expected Dec 2027) with a *Bachelor of Computer Science* from the **University of Waterloo** (June 2022). Specializes in open-source LLM downsizing (`rightsize-llm`), QLoRA SFT + DPO model distillation, hybrid cloud–edge ONNX routing, FastAPI/Kafka/Redis/AWS serving infrastructure, and cross-platform iOS/Android engineering—with proven production impact across **Haistellar**, **Oakhill Pines**, **IBM**, **Ecobee**, and **MindsLab**.
+ML & AI Engineer and MSCS Candidate at **Georgia Tech** (*Master of Science in Computer Science — AI/ML*, Expected Dec 2027) with a *Bachelor of Computer Science* from the **University of Waterloo** (June 2022). Specializes in open-source LLM downsizing ([`minfit-llm`](https://github.com/hrak109/minfit-llm)), QLoRA SFT + DPO model distillation, hybrid cloud–edge ONNX routing, FastAPI/Kafka/Redis/AWS serving infrastructure, and cross-platform iOS/Android engineering—with proven production impact across **Haistellar**, **Oakhill Pines**, **IBM**, **Ecobee**, and **MindsLab**.
 
 * 📄 **Full Interactive Resume & Experience:** [haistellar.com/developer](https://haistellar.com/developer)
 * 🔗 **Links:** [LinkedIn (`linkedin.com/in/hbb109`)](https://www.linkedin.com/in/hbb109/) · [GitHub (`github.com/hrak109`)](https://github.com/hrak109)
