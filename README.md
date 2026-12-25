@@ -33,7 +33,7 @@
 | <img src="https://haistellar.com/assets/images/logo_v2.png" alt="Stellar" width="20" height="20" align="absmiddle" /> **Stellar** | **Instant Log & Share** — Diary, Workout & Calorie Tracker (`Powered by Haistellar AI`) | iOS & Android | [Product Page](https://haistellar.com/products/stellar) · [App Store](https://apps.apple.com/us/app/stellar-ai-life-companions/id6768465620) · [Google Play](https://play.google.com/store/apps/details?id=com.haistellar.stellar) |
 | <img src="https://haistellar.com/assets/images/tradingcast_icon.png" alt="TradingCast" width="20" height="20" align="absmiddle" /> **TradingCast** | Stock market weather forecast & macro regime radar (`Powered by Haistellar Quant`) | iOS & Android | [Product Page](https://haistellar.com/products/tradingcast) *(In Development)* |
 | <img src="assets/icons/trady.svg" alt="Trady" width="20" height="20" align="absmiddle" /> **Trady** | Quantitative stock research & portfolio intelligence (`Powered by Haistellar Quant`) | Web | [Product Page](https://haistellar.com/products/trady) · [Internal Beta](https://trady.haistellar.com) *(In Testing)* |
-| <img src="assets/icons/luminai.svg" alt="Luminai" width="20" height="20" align="absmiddle" /> **Luminai** | Automated AI customer support & custom knowledge base (`Powered by Haistellar AI`) | Web & WordPress | [Product Page](https://haistellar.com/products/luminai) · [WordPress.org](https://wordpress.org/plugins/luminai/) |
+| <img src="assets/icons/luminai.svg" alt="LuminAI" width="20" height="20" align="absmiddle" /> **LuminAI - AI Chatbot for Your Website** | Automated AI customer support & custom knowledge base (`Powered by Haistellar AI`) | Web & WordPress | [Product Page](https://haistellar.com/products/luminai) · [WordPress.org](https://wordpress.org/plugins/luminai/) |
 | <img src="assets/icons/aura.png" alt="Aura" width="20" height="20" align="absmiddle" /> **Aura** | Low-latency WebRTC home security streaming matrix using the Wyze API *(Wyze cameras & products only for now)* | Windows 11 | [Product Page](https://haistellar.com/products/aura) · [GitHub](https://github.com/hrak109/aura) · [Download](https://github.com/hrak109/aura/releases/latest) |
 | <img src="assets/icons/glidify.png" alt="Glidify" width="20" height="20" align="absmiddle" /> **Glidify** | Apple Magic Trackpad kinetic glide scrolling for Windows 11 | Windows 11 | [Product Page](https://haistellar.com/products/glidify) · [GitHub](https://github.com/hrak109/glidify) · [Download](https://github.com/hrak109/glidify/releases/latest) |
 
@@ -81,13 +81,13 @@
 
 ---
 
-### 4. <img src="assets/icons/luminai.svg" alt="Luminai Logo" width="28" height="28" align="absmiddle" /> [Luminai](https://haistellar.com/products/luminai) — *Automate Your Support with Luminai*
+### 4. <img src="assets/icons/luminai.svg" alt="LuminAI Logo" width="28" height="28" align="absmiddle" /> [LuminAI - AI Chatbot for Your Website](https://haistellar.com/products/luminai) — *Automate Your Support 24/7*
 `POWERED BY HAISTELLAR AI` · `Web` · `WordPress` · [WordPress.org](https://wordpress.org/plugins/luminai/)
 
-**The AI support chatbot that actually understands your business.** Add your business details, policies, and FAQs in WordPress, and let Luminai answer customer questions with pinpoint accuracy, 24/7:
+**The AI support chatbot that actually understands your business.** Add your business details, policies, and FAQs in WordPress, and let LuminAI answer customer questions with pinpoint accuracy, 24/7:
 
-* **📚 Custom Knowledge Base:** Easily add your business hours, pricing, services, and FAQs directly in WordPress. Luminai answers strictly from your business context.
-* **⚡ 24/7 Customer Support with Zero Hallucinations:** Delivers instant streaming responses around the clock—when a question falls outside your business info, Luminai gracefully directs visitors to contact your office instead of guessing.
+* **📚 Custom Knowledge Base:** Easily add your business hours, pricing, services, and FAQs directly in WordPress. LuminAI answers strictly from your business context.
+* **⚡ 24/7 Customer Support with Zero Hallucinations:** Delivers instant streaming responses around the clock—when a question falls outside your business info, LuminAI gracefully directs visitors to contact your office instead of guessing.
 * **🔌 WordPress Native:** Integrate in one click via site-wide auto-injection, the `[luminai_chat]` shortcode, or the built-in Elementor widget.
 * **💳 Transparent Stripe Plans:** Start free right inside WordPress and upgrade anytime — **Free** (\$0/month), **Premium** (\$10/month), and **Enterprise** (\$39/month), with optional metered pay-as-you-go overages and spend caps.
 
