@@ -125,11 +125,11 @@
 
 ## 🧩 Haistellar Infrastructure Repositories
 
-Behind our AI-powered products, the Haistellar platform is organized across three core infrastructure repositories:
+Behind our AI- and Quant-powered products, the Haistellar platform is organized across three core private infrastructure repositories:
 
-* **`haistellar-service`** — **Cloud Backend & API Services:** Hosts the core API servers, authentication, database management, and event-driven message brokers that connect our mobile and web applications.
-* **`haistellar-edge`** — **AI & Edge Inference Engine:** Runs Haistellar's distributed GPU compute workers, custom fine-tuned language models, RAG context pipelines, and proprietary ML & quant engines.
-* **`haistellar-web`** — **Web Portal & Control Console:** Powers the public [haistellar.com](https://haistellar.com) website, product pages, interactive developer portfolio, and live system management dashboard.
+* **`haistellar-service`** — **Multi-Product Cloud Backend, APIs & Web Portal:** Hosts all isolated product API services (`stellar-api`, `luminai-api`, `trady-api`, `haistellar-website-api`), shared Kafka & Redis infrastructure, authentication, PostgreSQL persistence, Stripe subscription & metered-overage billing, the Nginx gateway, and the public [haistellar.com](https://haistellar.com) website, product pages, interactive developer portfolio, and live admin control console (`websites/haistellar_website`).
+* **`haistellar-edge`** — **Distributed AI & Quant Inference Workers:** Runs Haistellar's multi-engine compute workers across local GPU and cloud backends—including **Ollama** and **vLLM** LLM serving workers, cloud fallback workers (`cloud_worker`), and dedicated quantitative finance ML workers (`quant_worker` and `trady_worker`) powering TradingCast and Trady.
+* **`haistellar-labs`** — **Private R&D, Domain Datasets & Model Distillation:** Houses Haistellar's product-specific domain recipes, strict Pydantic event schemas, grounded reference databases (such as USDA/MFDS nutrition & MET physics validators), synthetic dataset generators, and evaluation suites—paired with our open-source [`minfit-llm`](https://github.com/hrak109/minfit-llm) framework to distill, benchmark, and verify compact production models like **StellarML**.
 
 ---
 
