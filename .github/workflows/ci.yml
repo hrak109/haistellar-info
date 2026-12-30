@@ -1,0 +1,30 @@
+name: Haistellar Info CI
+
+on:
+  push:
+    branches: [ main, master, develop ]
+  pull_request:
+    branches: [ main, master, develop ]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate README and icon assets
+        run: |
+          python3 - <<'PY'
+          import pathlib, re
+          root = pathlib.Path(".")
+          readme = root / "README.md"
+          assert readme.exists() and readme.stat().st_size > 0, "README.md missing or empty"
+          text = readme.read_text(encoding="utf-8")
+          for rel in set(re.findall(r'(?:src|href)="(assets/[^"]+)"', text)):
+              p = root / rel
+              assert p.exists() and p.stat().st_size > 0, f"Missing or empty asset: {rel}"
+          for icon in (root / "assets" / "icons").glob("*"):
+              assert icon.stat().st_size > 0, f"Empty icon: {icon}"
+          print("haistellar-info assets OK")
+          PY
