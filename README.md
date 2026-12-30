@@ -34,7 +34,7 @@
 | Product | Description | Platform | Links |
 | :--- | :--- | :--- | :--- |
 | <img src="https://haistellar.com/assets/images/logo_v2.png" alt="Stellar" width="20" height="20" align="absmiddle" /> **Stellar** | **Instant Log & Share** — Diary, Workout & Calorie Tracker (`Powered by Haistellar AI`) | iOS & Android | [Product Page](https://haistellar.com/products/stellar) · [App Store](https://apps.apple.com/us/app/stellar-ai-life-companions/id6768465620) · [Google Play](https://play.google.com/store/apps/details?id=com.haistellar.stellar) |
-| <img src="https://haistellar.com/assets/images/tradingcast_icon.png" alt="TradingCast" width="20" height="20" align="absmiddle" /> **TradingCast** | Stock market weather forecast & macro regime radar (`Powered by Haistellar Quant`) | iOS & Android | [Product Page](https://haistellar.com/products/tradingcast) *(In Development)* |
+| <img src="assets/icons/tradingcast.png" alt="TradingCast" width="20" height="20" align="absmiddle" style="border-radius: 4px;" /> **TradingCast** | Stock market weather forecast & macro regime radar (`Powered by Haistellar Quant`) | iOS & Android | [Product Page](https://haistellar.com/products/tradingcast) *(In Development)* |
 | <img src="assets/icons/trady.svg" alt="Trady" width="20" height="20" align="absmiddle" /> **Trady** | Quantitative stock research & portfolio intelligence (`Powered by Haistellar Quant`) | Web | [Product Page](https://haistellar.com/products/trady) · [Internal Beta](https://trady.haistellar.com) *(In Testing)* |
 | <img src="assets/icons/luminai.png" alt="LuminAI" width="20" height="20" align="absmiddle" style="border-radius: 4px;" /> **LuminAI** | Automated AI customer support & custom knowledge base (`Powered by Haistellar AI`) | Web & WordPress | [Product Page](https://haistellar.com/products/luminai) · [WordPress.org](https://wordpress.org/plugins/luminai/) |
 | <img src="assets/icons/aura.png" alt="Aura" width="20" height="20" align="absmiddle" /> **Aura** | Low-latency WebRTC home security streaming matrix using the Wyze API *(Wyze cameras & products only for now)* | Windows 11 | [Product Page](https://haistellar.com/products/aura) · [GitHub](https://github.com/hrak109/aura) · [Download](https://github.com/hrak109/aura/releases/latest) |
@@ -60,7 +60,7 @@
 
 ---
 
-### 2. <img src="https://haistellar.com/assets/images/tradingcast_icon.png" alt="TradingCast Logo" width="28" height="28" align="absmiddle" style="border-radius: 6px;" /> [TradingCast](https://haistellar.com/products/tradingcast) — *Stock Market Weather Forecast*
+### 2. <img src="assets/icons/tradingcast.png" alt="TradingCast Logo" width="28" height="28" align="absmiddle" style="border-radius: 6px;" /> [TradingCast](https://haistellar.com/products/tradingcast) — *Stock Market Weather Forecast*
 `POWERED BY HAISTELLAR QUANT` · `iOS` · `Android` · `In Development`
 
 **Wall Street, translated into weather.** TradingCast turns macro regimes, causal 4-state HMM probabilities, 12-sector rotation, and your watchlist ("My Cities") into intuitive daily forecasts:
