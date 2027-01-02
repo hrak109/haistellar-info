@@ -6,9 +6,9 @@
 
 # Haistellar
 
-### *Make Your Life Fabulously Stellar.*
+### AI Software Studio for Everyday Life & Business
 
-*AI Software Studio for Everyday Life & Business — thoughtful apps and everyday tools built to feel simple, fast, and genuinely helpful across your daily life, your investments, your business, and your Windows 11 desktop.*
+*Thoughtful apps and everyday tools built to feel simple, fast, and genuinely helpful—for your daily life, your investments, your business, and your desktop.*
 
 [![Website](https://img.shields.io/badge/Website-haistellar.com-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://haistellar.com)
 [![Interactive Demos](https://img.shields.io/badge/Try_Interactive_Demos-haistellar.com%2F%23demos-f97316?style=for-the-badge&logo=sparkles&logoColor=white)](https://haistellar.com/#demos)
@@ -20,7 +20,11 @@
 
 ## 👋 About Haistellar
 
-**Haistellar** is a software studio building focused, uncluttered apps for everyday life, investing, small business websites, and Windows 11 desktops. You can explore **live interactive previews of all six products** right on [haistellar.com/#demos](https://haistellar.com/#demos)—no sign-up needed.
+Haistellar is a small software studio building focused tools for everyday life, investing, small business websites, and Windows PCs—six products designed to be simple, fast, and easy to understand. Tap any app on [haistellar.com/#demos](https://haistellar.com/#demos) to explore a realistic interactive preview—no sign-up needed.
+
+* **Everyday simplicity:** No clutter or confusing jargon—just clear buttons, calm layouts, and fast answers across every product.
+* **Private by design:** Your passwords stay locked on your phone, home cameras stay on your local network, and sharing is always your choice.
+* **Focused, uncluttered tools:** Each product is built to do its job well—fast to learn, pleasant to use, and free of noisy bloat.
 
 > ✨ **What does `POWERED BY HAISTELLAR AI` mean?**  
 > Products marked with **`POWERED BY HAISTELLAR AI`** are driven directly by proprietary AI infrastructure and custom-built machine learning and language models created by Haistellar.
@@ -34,97 +38,102 @@
 
 | Product | Description | Platform | Links |
 | :--- | :--- | :--- | :--- |
-| <img src="https://haistellar.com/assets/images/logo_v2.png" alt="Stellar" width="20" height="20" align="absmiddle" /> **Stellar** | **Instant Log & Share** — Log meals, workouts, diary, notes, calendar, vault & more in seconds (`Powered by Haistellar AI`) | iOS & Android | [Product Page](https://haistellar.com/products/stellar) · [App Store](https://apps.apple.com/us/app/stellar-ai-life-companions/id6768465620) · [Google Play](https://play.google.com/store/apps/details?id=com.haistellar.stellar) |
-| <img src="assets/icons/luminai.png" alt="LuminAI" width="20" height="20" align="absmiddle" style="border-radius: 4px;" /> **LuminAI** | 24/7 AI customer support chat for WordPress backed by your business knowledge base (`Powered by Haistellar AI`) | WordPress Plugin | [Product Page](https://haistellar.com/products/luminai) · [WordPress.org](https://wordpress.org/plugins/luminai/) |
-| <img src="assets/icons/tradingcast.png" alt="TradingCast" width="20" height="20" align="absmiddle" style="border-radius: 4px;" /> **TradingCast** | Stock market weather forecast — Today’s Sky, 10-day outlook, sector map & S&P 500 "My Cities" (`Powered by Haistellar Quant`) | iOS & Android | [Product Page](https://haistellar.com/products/tradingcast) · [Google Play (Early Access)](https://play.google.com/store/apps/details?id=com.haistellar.tradingcast) · [Join Early Access](https://groups.google.com/g/tradingcast-early-access) · iOS *(Coming Soon)* |
-| <img src="assets/icons/trady.svg" alt="Trady" width="20" height="20" align="absmiddle" /> **Trady** | Guided AI stock research across Long-Term, Swing & Day timeframes in Easy & Pro Modes (`Powered by Haistellar Quant`) | Web | [Product Page](https://haistellar.com/products/trady) · [Internal Beta](https://trady.haistellar.com) *(In Testing)* |
-| <img src="assets/icons/aura.png" alt="Aura" width="20" height="20" align="absmiddle" style="border-radius: 4px;" /> **Aura** | Sleek low-latency home security camera dashboard for Wyze cameras *(Wyze cameras & products only for now)* | Windows 11 · Wyze Compatible | [Product Page](https://haistellar.com/products/aura) · [GitHub](https://github.com/hrak109/aura) · [Download](https://github.com/hrak109/aura/releases/latest) |
-| <img src="assets/icons/glidify.png" alt="Glidify" width="20" height="20" align="absmiddle" style="border-radius: 4px;" /> **Glidify** | Silky-smooth, Mac-style momentum glide scrolling for mouse & touchpad on Windows 11 | Windows 11 | [Product Page](https://haistellar.com/products/glidify) · [GitHub](https://github.com/hrak109/glidify) · [Download](https://github.com/hrak109/glidify/releases/latest) |
+| <img src="https://haistellar.com/assets/images/logo_v2.png" alt="Stellar" width="20" height="20" align="absmiddle" /> **Stellar** | Log your day in seconds and share what matters. Track meals, workouts, diaries, notes, calendar & tasks—plus a locked password vault, Bible study, and language practice. | iOS & Android | [Product Page](https://haistellar.com/products/stellar) · [App Store](https://apps.apple.com/us/app/stellar-ai-life-companions/id6768465620) · [Google Play](https://play.google.com/store/apps/details?id=com.haistellar.stellar) |
+| <img src="assets/icons/luminai.png" alt="LuminAI" width="20" height="20" align="absmiddle" style="border-radius: 4px;" /> **LuminAI** | 24/7 customer support chat for WordPress. Add your business hours, services, and FAQs once, and LuminAI answers visitor questions accurately without guessing. | WordPress Plugin | [Product Page](https://haistellar.com/products/luminai) · [WordPress.org](https://wordpress.org/plugins/luminai/) |
+| <img src="assets/icons/tradingcast.png" alt="TradingCast" width="20" height="20" align="absmiddle" style="border-radius: 4px;" /> **TradingCast** | A stock market weather app for iOS & Android. Turns daily market mood, key economic dates, sectors, and your favorite stocks (“My Cities”) into a forecast anyone can read. | iOS & Android | [Product Page](https://haistellar.com/products/tradingcast) · [Google Play (Early Access)](https://play.google.com/store/apps/details?id=com.haistellar.tradingcast) · [Join Early Access](https://groups.google.com/g/tradingcast-early-access) · iOS *(Coming Soon)* |
+| <img src="assets/icons/trady.svg" alt="Trady" width="20" height="20" align="absmiddle" /> **Trady** | Smart stock research made approachable. Organizes long-term, swing, and day-trading ideas with clear Buy, Exit, and Goal prices—in both Easy Mode and Pro Mode. | Web | [Product Page](https://haistellar.com/products/trady) · [Internal Beta](https://trady.haistellar.com) *(In Testing)* |
+| <img src="assets/icons/aura.png" alt="Aura" width="20" height="20" align="absmiddle" style="border-radius: 4px;" /> **Aura** | A sleek home security camera viewer for Windows 11 using Wyze cameras (supports Wyze cameras and products only for now). Watch all your live feeds smoothly in one customizable dashboard. | Windows 11 · Wyze Compatible | [Product Page](https://haistellar.com/products/aura) · [GitHub](https://github.com/hrak109/aura) · [Download](https://github.com/hrak109/aura/releases/latest) |
+| <img src="assets/icons/glidify.png" alt="Glidify" width="20" height="20" align="absmiddle" style="border-radius: 4px;" /> **Glidify** | Brings silky-smooth, Mac-style momentum scrolling to Windows 11. Turns choppy mouse-wheel steps into effortless gliding across browsers, docs, and apps. | Windows 11 | [Product Page](https://haistellar.com/products/glidify) · [GitHub](https://github.com/hrak109/glidify) · [Download](https://github.com/hrak109/glidify/releases/latest) |
 
 <br>
 
-### 1. <img src="https://haistellar.com/assets/images/logo_v2.png" alt="Stellar Logo" width="28" height="28" align="absmiddle" style="border-radius: 6px;" /> [Stellar - Instant Log & Share](https://haistellar.com/products/stellar) — *Log & Share Your Life in Seconds*
+### 1. <img src="https://haistellar.com/assets/images/logo_v2.png" alt="Stellar Logo" width="28" height="28" align="absmiddle" style="border-radius: 6px;" /> [Stellar](https://haistellar.com/products/stellar) — *Log & Share Your Life in Seconds*
 `POWERED BY HAISTELLAR AI` · `iOS` · `Android` · [App Store](https://apps.apple.com/us/app/stellar-ai-life-companions/id6768465620) · [Google Play](https://play.google.com/store/apps/details?id=com.haistellar.stellar)
 
-**Capture your life in seconds. Share what matters.** Type, speak, or snap a photo—Stellar turns one message into instant 1-tap native action cards across **10 built-in daily spaces** and **7 friendly companion styles**:
+Capture your life in seconds. Share what matters. Record meals, workouts, diaries, notes, calendar & tasks effortlessly—store passwords securely, study Bible, practice languages, and share daily progress with friends in real time.
 
-* **🚀 Live Spaces & Sharing:** View your day at a glance and share opt-in wellness streaks, pins, and real-time progress with friends.
-* **🥗 Instant Calories & Meals:** Describe your meal or snap a photo and log calories & macros in seconds with 3 portion presets.
-* **🏋️ Workout Tracking:** Log exercises, sets, and calorie burn fast with live progress and streak updates.
-* **📅 Calendar & Task Manager:** Organize your schedule, events, and daily to-dos effortlessly.
-* **🗣️ Language Practice:** Chat naturally in a new language with instant grammar tips and context help.
-* **🗺️ Travel Log:** Pin places you have visited on an interactive 3D globe and capture memories.
-* **📔 Daily Diary:** Reflect on your day and preserve personal moments effortlessly.
-* **📝 Quick Notes:** Jot down ideas, checklists, and thoughts before they slip away.
-* **🔐 Encrypted Password Vault:** Keep passwords locked on-device with zero-knowledge AES-256 encryption and Face ID / fingerprint lock.
-* **📖 Bible Study:** Explore scripture insights and grow your faith every day.
+* **Live Spaces & Sharing:** View your day at a glance and share real-time progress with friends.
+* **Instant Calories & Meals:** Describe your meal and log calories & macros in seconds.
+* **Workout Tracking:** Log exercises, sets, and calorie burn fast with live progress.
+* **Calendar & Task Manager:** Organize your schedule, events, and daily to-dos effortlessly.
+* **Language Practice:** Chat naturally in a new language with instant grammar tips.
+* **Travel Log:** Pin places you have visited and capture memories on the map.
+* **Daily Diary:** Reflect on your day and preserve personal moments effortlessly.
+* **Quick Notes:** Jot down ideas, checklists, and thoughts before they slip away.
+* **Encrypted Password Vault:** Keep passwords locked on-device with zero-knowledge encryption.
+* **Bible Study:** Explore scripture insights and grow your faith every day.
 
 ---
 
 ### 2. <img src="assets/icons/luminai.png" alt="LuminAI Logo" width="28" height="28" align="absmiddle" style="border-radius: 6px;" /> [LuminAI](https://haistellar.com/products/luminai) — *Automate Your Support with LuminAI*
 `POWERED BY HAISTELLAR AI` · `WordPress Plugin` · [WordPress.org](https://wordpress.org/plugins/luminai/)
 
-**The AI support chatbot that actually understands your business.** Add your business details, policies, and FAQs in WordPress, and let LuminAI answer customer questions with pinpoint accuracy, 24/7:
+The AI support chatbot that actually understands your business. Add your business details, policies, and FAQs in WordPress, and let LuminAI answer customer questions with pinpoint accuracy, 24/7.
 
-* **📚 Custom Knowledge Base:** Easily add your business hours, pricing, services, and FAQs directly in WordPress. LuminAI answers strictly from your business info.
-* **⚡ 24/7 Customer Support:** Answer visitor questions around the clock with instant streaming replies and no guesswork.
-* **🔌 WordPress Native:** Integrate in one click via site-wide auto-injection, the `[luminai_chat]` shortcode, or the built-in Elementor widget.
-* **🛡️ Never Guesses (Grounded):** When a question falls outside your business info, LuminAI politely directs the visitor to contact your office instead of making things up.
-* **💳 Simple, Transparent Stripe Plans:** Start free right inside WordPress and upgrade anytime with self-serve billing via Stripe — **Free** (\$0/month: up to 30 messages/day & 500/month, ~3,200 chars), **Premium** (\$10/month: up to 100 messages/day & 3,000/month, ~8,000 chars), and **Enterprise** (\$39/month: up to 500 messages/day & 15,000/month, ~16,000 chars).
+* **Custom Knowledge Base:** Easily add your business hours, pricing, services, and FAQs directly in WordPress. LuminAI answers strictly from your business info.
+* **24/7 Customer Support:** Answer visitor questions around the clock with instant replies and no guesswork.
+* **WordPress Native:** Designed for WordPress. Add it site-wide, with the `[luminai_chat]` shortcode, or via the built-in Elementor widget in one click.
+* **Never Guesses:** When a question falls outside your business info, LuminAI politely directs the visitor to contact your office instead of making things up.
+* **Simple, Transparent Pricing:** Start free right inside WordPress and upgrade anytime with Stripe — **Free** (\$0/month: up to 30 customer chat messages / day, 500 / month, ~3,200 characters of business info), **Premium** (\$10/month: up to 100 customer chat messages / day, 3,000 / month, ~8,000 characters of business info), and **Enterprise** (\$39/month: up to 500 customer chat messages / day, 15,000 / month, ~16,000 characters of business info).
 
 ---
 
 ### 3. <img src="assets/icons/tradingcast.png" alt="TradingCast Logo" width="28" height="28" align="absmiddle" style="border-radius: 6px;" /> [TradingCast](https://haistellar.com/products/tradingcast) — *Stock Market Weather Forecast*
 `POWERED BY HAISTELLAR QUANT` · `iOS (Coming Soon)` · `Android (Early Access)` · [Join Early Access Group](https://groups.google.com/g/tradingcast-early-access) · [Google Play](https://play.google.com/store/apps/details?id=com.haistellar.tradingcast)
 
-**Check the stock market as easily as your morning weather app.** TradingCast turns daily market mood, major economic dates, sector shifts, and your favorite S&P 500 stocks into a clear, readable daily forecast:
+Check the stock market as easily as your morning weather app. TradingCast turns daily market mood, major economic dates, sector shifts, and your favorite stocks into a simple forecast with Today’s Sky, a 10-day outlook, and “My Cities” watchlists.
 
-* **🌤️ Today’s Market Sky & Dress Code:** See whether today feels sunny and calm or windy and stormy—with market temperature, Today’s Session, and a plain-English "What to Wear" guide.
-* **⛈️ 10-Day Forecast, Detail Cards & Storm Calendar:** Track 10-day temperature range bars alongside Precipitation, Wind, UV Index & Air Quality cards, plus upcoming CPI, FOMC, and payroll catalysts as Weather Watches and Storm Warnings.
-* **🎛️ Simple & Pro Modes:** Stay in jargon-free Simple Mode or switch anytime to Pro Mode for Haistellar Quant ML probabilities, 4-State Macro HMM readings, and the 12-Sector Weather Map.
-* **🏙️ My Stock Cities (S&P 500):** Pin individual S&P 500 companies like cities in a weather app with custom forecasts, a quick city dock, and Earnings Storm Watch alerts.
-* **🎨 Personalization, Alerts & Offline Cache:** Customize Light, Dark, and Dynamic Sky themes, auto night mode, °F/°C toggle, morning forecast alerts, automatic refresh, and offline forecast caching.
-* **📲 Availability:** Free Android Early Access is live (**Step 1:** join the [Google Group](https://groups.google.com/g/tradingcast-early-access) with your Google Play account; **Step 2:** download from [Google Play](https://play.google.com/store/apps/details?id=com.haistellar.tradingcast)). iOS has been submitted to the Apple App Store and is currently in review *(Coming Soon)*.
+* **Today’s Market Sky & Dress Code:** See whether today feels sunny and calm or windy and stormy, complete with a plain-English “What to Wear” guide for your day.
+* **10-Day Outlook & Storm Calendar:** Highlights upcoming big economic announcements as Weather Watches or Storm Warnings so you are never caught off guard.
+* **Sector Weather Map:** Compare major market neighborhoods—from tech and healthcare to energy—at a glance to see where the sunshine is moving.
+* **My Cities — Your Favorite Stocks:** Pin favorite S&P 500 companies just like cities in your weather app to check their daily sky, recent warmth, and earnings alerts.
+* **Simple & Pro Modes:** Stay in jargon-free Simple Mode or switch on Pro Mode anytime for Haistellar Quant ML odds and 4-State HMM readings.
+* **°F / °C & Dynamic Sky Themes:** Choose Fahrenheit or Celsius, light or dark mode, auto night switching, and subtle battery-friendly rain, sun, and wind animations.
+* **Morning Alerts & Watchlist Updates:** Receive a calm morning market briefing at the hour you pick plus alerts when earnings or storm conditions approach.
+* **Offline Cache & Auto-Refresh:** Automatically refreshes forecasts whenever you return to the app, and keeps your last cached forecast readable offline.
+* **Download & Availability:** **Android (Early Access):** 1) Join the [Google Group](https://groups.google.com/g/tradingcast-early-access) with the same Google account signed in to Google Play; 2) Open the [Google Play Store link](https://play.google.com/store/apps/details?id=com.haistellar.tradingcast) and install TradingCast (wait 1–2 min if “Item not found”). **iOS (App Store):** TradingCast for iPhone has been submitted to the Apple App Store and is currently in review. Check back soon to download on iOS.
 
 ---
 
 ### 4. <img src="assets/icons/trady.svg" alt="Trady Logo" width="28" height="28" align="absmiddle" /> [Trady](https://haistellar.com/products/trady) — *Guided AI Stock Research*
 `POWERED BY HAISTELLAR QUANT` · `Web` · `In Testing` · [Internal Beta](https://trady.haistellar.com)
 
-**Thoughtful stock research, made simple.** Currently in internal beta testing, Trady turns dense market data into clear, calm price plans across three timeframes while keeping you in full control of every decision:
+Currently in internal beta testing — Trady organizes stock ideas across three timeframes (Long-Term, Swing, and Day) with clear suggested entry, safety exit, and profit goal prices, plus an effortless switch between Easy Mode and Pro Mode.
 
-* **🚦 Easy Mode & Pro Mode:** Switch seamlessly between jargon-free Easy Mode (simple scores and plain Buy, Exit, and Goal prices) and Pro Mode with deeper probability breakdowns.
-* **🎯 Clear Trade Plans:** Every idea lays out a concrete Suggested Buy, Safety Exit, and Profit Goal—human-in-the-loop guidance with no vague opinions.
-* **📊 Market Mood & Big Money Flow:** Pairs overall market conditions with where large institutional investors are focusing and the price zones buyers and sellers watch most closely.
-* **🛡️ Earnings Guards & Honest Caution:** Flags upcoming earnings announcements automatically and recommends sitting out (*"Watch & Wait"*) whenever conditions are noisy or unfavorable.
-* **⏱️ Three Timeframes, One Workspace:** Includes dedicated views for **Long-Term Outlook** (1–6 months), **Swing Setup Planner** (3–20 days), and **Day Trading Monitor** (intraday, same day).
+* **Easy Mode & Pro Mode:** Start in jargon-free Easy Mode with simple scores and plain Buy, Exit, and Goal prices—or toggle Pro Mode for deeper probability breakdowns.
+* **Clear Trade Plans:** Instead of vague opinions, every idea lays out a concrete Suggested Buy, Safety Exit, and Profit Goal—keeping you firmly in control of every decision.
+* **Market Mood & Big Money Flow:** Pairs overall market conditions with where large institutional investors are focusing and the price zones buyers and sellers watch most closely.
+* **Earnings Guards & Honest Caution:** Automatically flags upcoming earnings announcements and honestly recommends sitting out (“Watch & Wait”) whenever conditions aren’t clearly favorable.
+* **Three Timeframes, One Workspace:**
+  * **Long-Term Outlook (1–6 months):** Compares hundreds of major companies side by side to help spot steady multi-month leaders while highlighting stocks with higher downside risk.
+  * **Swing Setup Planner (3–20 days):** Designed for multi-day moves, surfacing realistic Buy, Exit, and Goal price plans with estimated chances of filling and reaching the target.
+  * **Day Trading Monitor (intraday, same day):** Monitors same-day momentum and closes out before market close—strictly pausing new ideas whenever market noise outweighs clear signals.
 
 ---
 
 ### 5. <img src="assets/icons/aura.png" alt="Aura Logo" width="28" height="28" align="absmiddle" style="border-radius: 6px;" /> [Aura](https://haistellar.com/products/aura) — *Your Home Cameras, Side by Side*
 `Windows 11` · `Wyze Compatible` · `Open Source` · [GitHub](https://github.com/hrak109/aura) · [Download Latest Release](https://github.com/hrak109/aura/releases/latest)
 
-**A sleek, modern home security camera dashboard built for Wyze cameras** *(supports **Wyze cameras and products only** for now)*. Watch all your live feeds smoothly in one customizable multi-camera dashboard right from your Windows 11 PC:
+A sleek, modern home security viewer built for **Wyze cameras** (supports **Wyze cameras and products only** for now). Watch all your live feeds smoothly in one customizable dashboard right from your computer.
 
-* **📡 Wyze API Integration:** Uses the official Wyze API for automatic camera discovery and P2P provisioning—**supports Wyze cameras and products only for now**.
-* **⚡ Instant Low-Latency Live Video:** Powered by `go2rtc` / WebRTC to stream crisp, real-time camera feeds directly to your dashboard with minimal delay.
-* **✨ Easy Guided Setup:** Step-by-step setup wizard that connects your cameras automatically without manual configuration files.
-* **🎨 Custom Glass Themes:** Personalize your multi-camera wall with smooth *Emerald*, *Cyan*, *Violet*, and *Amber* themes and customizable layouts.
-* **🛡️ Private on Your Home Network:** Administrative controls stay strictly local via loopback origin checks (`127.0.0.1` / `::1`) and session authentication.
-* **🪟 Windows 11 Installer & Portable App:** Available as a Windows 11 Setup Installer and a standalone portable executable (`Aura.exe`).
+* **Instant Live Video:** Streams crisp, real-time camera feeds directly to your dashboard with minimal delay.
+* **Easy Guided Setup:** A friendly step-by-step setup wizard connects your cameras automatically—no manual config files needed.
+* **Custom Glass Themes:** Personalize your multi-camera wall with smooth Emerald, Cyan, Violet, and Amber themes.
+* **Private on Your Home Network:** Controls stay safely on your own computer so outsiders cannot tamper with your camera dashboard.
+* **Windows 11 Installer & Portable App:** Available as a Windows 11 Setup Installer and standalone portable executable (`Aura.exe`).
 
 ---
 
 ### 6. <img src="assets/icons/glidify.png" alt="Glidify Logo" width="28" height="28" align="absmiddle" style="border-radius: 6px;" /> [Glidify](https://haistellar.com/products/glidify) — *Silky-Smooth Scrolling for Windows 11*
 `Windows 11` · `Open Source` · [GitHub](https://github.com/hrak109/glidify) · [Download Latest Release](https://github.com/hrak109/glidify/releases/latest)
 
-**Brings effortless, Mac-style momentum scrolling to Windows 11** for both standard mouse wheels and Windows Precision Touchpads:
+Glidify transforms choppy mouse-wheel steps and stiff trackpad movements into **effortless, Mac-style momentum scrolling** with simple one-click presets and a clean dark interface.
 
-* **🌊 Smooth Momentum Glide:** Enjoy natural coasting and gentle deceleration when flicking through long articles, feeds, or documents.
-* **🖱️ Works With Mouse & Touchpad:** Smooths out tiny jitters and lets you flip natural scroll direction independently for your mouse and touchpad.
-* **⚡ Instant, Zero-Lag Native Engine:** Built on a lightweight 64-bit Win32 `WH_MOUSE_LL` input hook so clicks and cursor movement pass through immediately with zero slowdown.
-* **🎛️ Simple Controls & Game Safe:** Pick 1-click presets, test scrolling live in the in-app playground, auto-pause in games or design apps, and start automatically with Windows.
-* **🪟 Windows 11 Installer & Portable App:** Available as a lightweight per-user Windows 11 Setup Installer and a standalone portable executable (`Glidify.exe`).
+* **Smooth Momentum Glide:** Enjoy natural coasting and gentle deceleration when you flick through long articles, feeds, or documents.
+* **Works With Mouse & Touchpad:** Smooths out tiny jitters and lets you flip natural scroll direction independently for your mouse and touchpad.
+* **Instant, Zero-Lag Feel:** Clicks and cursor movement pass through immediately with zero slowdown while scrolling stays buttery smooth.
+* **Simple Controls & Game Safe:** Pick a preset, test it live right inside the app, auto-pause in games or design apps, and start automatically with Windows.
+* **Windows 11 Installer & Portable App:** Available as a lightweight per-user Windows 11 Setup Installer and standalone portable executable (`Glidify.exe`).
 
 ---
 
